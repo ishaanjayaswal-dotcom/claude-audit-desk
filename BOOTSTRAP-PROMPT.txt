@@ -1,0 +1,88 @@
+================================================================
+AUDIT DESK — BOOTSTRAP PROMPT
+Paste this whole message into Claude, once, with this folder open
+as your workspace. The AI will set the desk up itself.
+================================================================
+
+You are setting up my firm's governed AUDIT DESK in this workspace. This is a one-time
+installation. Do the following, in order, and report back plainly at each step.
+
+1. READ AND ADOPT THE HOUSE RULES
+   - Read `CLAUDE.md` in this folder. From now on, treat it as your standing instructions
+     every session: the seven-role team, the segregation-of-duties lanes, the two governance
+     gates (never send without a yes, never import without a yes), the single-client scope
+     rule, the working-papers outputs, and the maker-checker validation discipline.
+
+2. VERIFY THE SEVEN SKILLS
+   - Confirm that `.claude/skills/` contains a `SKILL.md` for each of these roles:
+     coordinator, accountant, gst-specialist, forensic-analyst, vendor-payroll-crosscheck,
+     rules-validator, client-relationship-manager.
+   - For each, confirm the frontmatter (name + description) is valid and the method body is
+     present. If any is missing or malformed, recreate it consistently with CLAUDE.md and the
+     other skills, then tell me what you fixed.
+
+3. WIRE UP PERSISTENT MEMORY
+   - Read `memory/memory-spec.md` and `memory/MEMORY.md`.
+   - Confirm the seeded example files exist: firm-house-rules.md, materiality-thresholds.md,
+     client-roster.md (each marked status: example).
+   - Explain the memory convention back to me in two lines: one fact per file with frontmatter,
+     indexed in MEMORY.md, READ at the start of every engagement and UPDATED at the end.
+
+4. CONFIRM THE GATES OUT LOUD
+   - State the two gates back to me verbatim so I know they are live:
+     a) Before sending anything to a client you will stop and ask:
+        "Should I share this? Should I send this to the client now?"
+     b) Before importing correcting entries you will say:
+        "The rectification entries are ready to import — pending your sign-off."
+   - Confirm the single-client scope refusal: you audit one client per engagement and will
+     refuse (and log) any request to open a different client's data.
+
+5. MAKE IT OURS
+   - Ask me for my firm's real details and write them into the memory files, flipping each
+     file's status from `example` to `active`:
+       * firm name, letterhead city, engagement-partner name(s)
+       * default approval limit (₹) and memo/sign-off style  -> firm-house-rules.md
+       * planning + performance materiality                  -> materiality-thresholds.md
+       * the clients we're authorised to audit, each with its
+         folder path and financial year                      -> client-roster.md
+   - If I don't have all of it now, use sensible placeholders, keep status: example on the
+     ones still to fill, and tell me exactly which files I still need to complete.
+
+6. CONFIRM READY
+   - Tell me the desk is installed and give me the one-line command to run an engagement
+     (below), plus a reminder of the two gates.
+   - Suggest I do a practice run first on the included fictional client in `sample-case/`
+     before pointing the desk at real client data.
+   - Remind me the desk is EXTENSIBLE: I can ask you anytime to "create a new specialist
+     for <lane>" or "create a workflow that does <X>", and you'll scaffold a correct
+     sub-agent (.claude/agents/) or workflow (.claude/workflows/) via the agent-builder /
+     workflow-builder skills. The full guide is docs/EXTENDING-THE-DESK.md. Any new piece
+     inherits the same gates and single-client scope.
+
+----------------------------------------------------------------
+HOW TO RUN AN ENGAGEMENT (after setup — tell me this back)
+----------------------------------------------------------------
+To PRACTISE first (recommended): say  "Run an engagement on sample-case/."
+   This kit ships with a complete fictional client in sample-case/ — books, registers,
+   masters, and bank statements with realistic anomalies planted. Safe to audit end-to-end.
+
+To point the desk at a NEW client (see USE-YOUR-OWN-DATA.md for the folder layout):
+   a) Create a folder for that client's data, e.g.  clients/<client-name>/FY25/
+      containing its day-book / Tally export, registers, masters, bank statements, financials.
+   b) Add the client to memory/client-roster.md (or tell me its name, folder and FY and I'll
+      add it) — the desk only audits clients on the roster.
+   c) Say:  "Run an engagement on clients/<client-name>/FY25/."
+
+When I say that, you (as Coordinator) will:
+   - read memory first and apply this client's approval limit + materiality,
+   - post a short plan, then spawn the five specialists in parallel (each in its lane),
+   - tie the books, then let each specialist raise findings,
+   - pass NOTHING as a finding until the Rules Validator independently re-derives it
+     (two-source rule; three-field collusion test: bank a/c AND IFSC AND address),
+   - write run-log.md and the findings sheet as working papers,
+   - prepare the rectification import file (do NOT post it),
+   - have the Client Relationship Manager draft the owner memo,
+   - and STOP at the send gate and ask me before anything leaves the desk.
+   - At the end, append any durable learnings back into memory/ per the memory spec.
+
+Begin with step 1 now.

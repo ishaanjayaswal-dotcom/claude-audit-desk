@@ -1,0 +1,11 @@
+EmpID,Name,Designation,Department,PAN,BankAccount,IFSC,Address,MonthlyGross,ContactEmail,DateOfJoining
+EMP-001,Bijay Pattnaik,Managing Director,Management,AFYPB2211C,50100411223344,HDFC0000612,"17, Forest Park, Bhubaneswar 751009",110000,bijay.pattnaik@example.com,2015-04-01
+EMP-002,Sasmita Sahu,General Manager - Ops,Operations,BLQPS3322D,33098076541122,SBIN0002099,"C-14, Nayapalli, Bhubaneswar 751012",78000,sasmita.sahu@example.com,2016-07-11
+EMP-003,Rakesh Behera,Accounts Manager,Finance,CMRPB4433E,91602233778899,UTIB0000201,"Flat 302, Jaydev Vihar, Bhubaneswar 751013",62000,rakesh.behera@example.com,2018-01-08
+EMP-004,Debashis Mohanty,Accounts Executive,Finance,DNSPM5544F,33012077645521,SBIN0001102,"Qr 12/B, Unit-9 Flats, Bhubaneswar 751022",41000,debashis.mohanty@example.com,2021-09-01
+EMP-005,Prangya Mishra,Sales Manager,Sales,EOTPM6655G,50100522334455,HDFC0001845,"B-9, Sailashree Vihar, Bhubaneswar 751021",58000,prangya.mishra@example.com,2019-05-20
+EMP-006,Alok Nayak,Stores Incharge,Stores,FPUPN7766H,09811223344556,ICIC0000341,"Plot 88, Laxmisagar, Bhubaneswar 751006",36000,alok.nayak@example.com,2020-02-17
+EMP-007,Pratap Swain,Purchase Officer,Procurement,GQVPS8877J,91702004155826,UTIB0000123,"Plot 45, Saheed Nagar, Bhubaneswar 751007",52000,pratap.swain@example.com,2019-11-04
+EMP-008,Jyoti Das,HR Executive,HR,HRWPD9988K,64023456112233,BARB0BHUBAN,"D-5, Old Town, Bhubaneswar 751002",34000,jyoti.das@example.com,2022-06-13
+EMP-009,Manas Sethi,Production Supervisor,Production,ISXPS0099L,33076054433221,SBIN0004410,"Qr 3/A, Kalinga Vihar, Bhubaneswar 751019",44000,manas.sethi@example.com,2017-10-02
+EMP-010,Lipsa Panda,Quality Inspector,Quality,JTYPP1100M,50100633445566,HDFC0002210,"Flat 108, Patia, Bhubaneswar 751024",32000,lipsa.panda@example.com,2023-03-27

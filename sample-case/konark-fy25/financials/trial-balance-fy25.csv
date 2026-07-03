@@ -1,0 +1,21 @@
+Ledger Account,Group,Debit,Credit
+Purchases,Direct Expenses,10342000,0
+Purchase Returns,Direct Expenses,0,691000
+Opening Stock,Direct Expenses,1820000,0
+Salaries & Wages,Indirect Expenses,6564000,0
+Rent,Indirect Expenses,720000,0
+Other Operating Expenses,Indirect Expenses,775200,0
+Depreciation,Indirect Expenses,750000,0
+Audit Fees,Indirect Expenses,150000,0
+Sales,Direct Income,0,22332400
+Fixed Assets (Gross),Fixed Assets,7500000,0
+Accumulated Depreciation,Fixed Assets,0,2250000
+Sundry Debtors,Current Assets,3366658,0
+GST Input Credit,Current Assets,1737180,0
+Bank - Axis Current,Current Assets,6945650,0
+Cash in Hand,Current Assets,56600,0
+Sundry Creditors,Current Liabilities,0,884056
+GST Output Liability,Current Liabilities,0,4019832
+Provision for Expenses,Current Liabilities,0,150000
+Share Capital,Capital,0,8000000
+Reserves & Surplus,Capital,0,2400000

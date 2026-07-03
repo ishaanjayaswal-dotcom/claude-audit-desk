@@ -1,0 +1,68 @@
+Voucher No,Date,Vendor,Narration,Debit,Credit,VoucherType
+PV-2001,2025-04-15,Kalinga Steel Traders,Purchase against invoice KST/2025/116 dt 2025-04-15,173600,0,Purchase
+PV-2002,2025-04-16,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/105 dt 2025-04-16,226100,0,Purchase
+PV-2003,2025-04-21,Mahanadi Polymers,Purchase against invoice MP/2025/113 dt 2025-04-21,111100,0,Purchase
+PV-2004,2025-04-23,Barabati Freight Lines,Purchase against invoice BFL/2025/114 dt 2025-04-23,95100,0,Purchase
+PV-2005,2025-05-11,Toshali Engineering Works,Purchase against invoice TEW/2025/105 dt 2025-05-11,163300,0,Purchase
+PV-2006,2025-05-14,Chilika Chemical Supplies,Purchase against invoice CCS/2025/113 dt 2025-05-14,234600,0,Purchase
+PV-2007,2025-05-17,Daya Valves & Fittings,Purchase against invoice DVF/2025/119 dt 2025-05-17,167700,0,Purchase
+PV-2008,2025-05-18,Jagannath Infra Services,Purchase against invoice JIS/2025/115 dt 2025-05-18,71200,0,Purchase
+PV-2009,2025-06-03,Kalinga Steel Traders,Purchase against invoice KST/2025/119 dt 2025-06-03,72100,0,Purchase
+PV-2010,2025-06-05,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/111 dt 2025-06-05,219400,0,Purchase
+PV-2011,2025-06-10,Mahanadi Polymers,Purchase against invoice MP/2025/116 dt 2025-06-10,67200,0,Purchase
+PV-2012,2025-06-10,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/126 dt 2025-06-10,126000,0,Purchase
+PV-2013,2025-06-15,Srikhetra Enterprises,Purchase against invoice SRE/2025/012 dt 2025-06-15,142000,0,Purchase
+CN-01,2025-06-20,Utkal Packaging Pvt Ltd,Credit note CN-01 from Utkal Packaging Pvt Ltd against invoice UP/2025/126,0,18000,Credit Note
+PV-2014,2025-06-25,Barabati Freight Lines,Purchase against invoice BFL/2025/119 dt 2025-06-25,228400,0,Purchase
+PV-2015,2025-07-15,Toshali Engineering Works,Purchase against invoice TEW/2025/107 dt 2025-07-15,85900,0,Purchase
+PV-2016,2025-07-16,Chilika Chemical Supplies,Purchase against invoice CCS/2025/119 dt 2025-07-16,87500,0,Purchase
+PV-2017,2025-07-17,Daya Valves & Fittings,Purchase against invoice DVF/2025/122 dt 2025-07-17,196200,0,Purchase
+PV-2018,2025-07-18,Srikhetra Enterprises,Purchase against invoice SRE/2025/019 dt 2025-07-18,156000,0,Purchase
+PV-2019,2025-07-25,Jagannath Infra Services,Purchase against invoice JIS/2025/116 dt 2025-07-25,189800,0,Purchase
+PV-2020,2025-08-03,Kalinga Steel Traders,Purchase against invoice KST/2025/124 dt 2025-08-03,185400,0,Purchase
+PV-2021,2025-08-09,Chilika Chemical Supplies,Purchase against invoice CCS/2025/214 dt 2025-08-09,420000,0,Purchase
+CN-02,2025-08-14,Chilika Chemical Supplies,Credit note CN-02 from Chilika Chemical Supplies against invoice CCS/2025/214,0,415000,Credit Note
+PV-2022,2025-08-14,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/117 dt 2025-08-14,91200,0,Purchase
+PV-2023,2025-08-18,Mahanadi Polymers,Purchase against invoice MP/2025/117 dt 2025-08-18,239600,0,Purchase
+PV-2024,2025-08-21,Barabati Freight Lines,Purchase against invoice BFL/2025/120 dt 2025-08-21,72900,0,Purchase
+PV-2025,2025-08-22,Srikhetra Enterprises,Purchase against invoice SRE/2025/026 dt 2025-08-22,138000,0,Purchase
+PV-2026,2025-09-03,Toshali Engineering Works,Purchase against invoice TEW/2025/110 dt 2025-09-03,134400,0,Purchase
+PV-2027,2025-09-05,Srikhetra Enterprises,Purchase against invoice SRE/2025/031 dt 2025-09-05,155000,0,Purchase
+PV-2028,2025-09-07,Chilika Chemical Supplies,Purchase against invoice CCS/2025/123 dt 2025-09-07,177600,0,Purchase
+PV-2029,2025-09-12,Daya Valves & Fittings,Purchase against invoice DVF/2025/128 dt 2025-09-12,160200,0,Purchase
+PV-2030,2025-09-21,Jagannath Infra Services,Purchase against invoice JIS/2025/120 dt 2025-09-21,180600,0,Purchase
+PV-2031,2025-10-03,Kalinga Steel Traders,Purchase against invoice KST/2025/127 dt 2025-10-03,231600,0,Purchase
+PV-2032,2025-10-06,Kalinga Steel Traders,Purchase against invoice KST/2025/118 dt 2025-10-04,240000,0,Purchase
+PV-2033,2025-10-06,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/118 dt 2025-10-06,140300,0,Purchase
+PV-2034,2025-10-08,Mahanadi Polymers,Purchase against invoice MP/2025/120 dt 2025-10-08,162300,0,Purchase
+PV-2035,2025-10-13,Kalinga Steel Traders,Purchase against invoice KST/2025/118 dt 2025-10-04,240000,0,Purchase
+PV-2036,2025-10-17,Barabati Freight Lines,Purchase against invoice BFL/2025/126 dt 2025-10-17,63700,0,Purchase
+PV-2037,2025-11-04,Toshali Engineering Works,Purchase against invoice TEW/2025/114 dt 2025-11-04,158300,0,Purchase
+PV-2038,2025-11-10,Srikhetra Enterprises,Purchase against invoice SRE/2025/044 dt 2025-11-10,164000,0,Purchase
+PV-2039,2025-11-12,Jagannath Infra Services,Purchase against invoice JIS/2025/077 dt 2025-11-12,471000,0,Purchase
+PV-2040,2025-11-14,Chilika Chemical Supplies,Purchase against invoice CCS/2025/127 dt 2025-11-14,82300,0,Purchase
+PV-2041,2025-11-22,Daya Valves & Fittings,Purchase against invoice DVF/2025/133 dt 2025-11-22,102400,0,Purchase
+PV-2042,2025-11-25,Nilachal Trading Co,Purchase against invoice NTC/2025/007 dt 2025-11-25,244000,0,Purchase
+PV-2043,2025-11-26,Jagannath Infra Services,Purchase against invoice JIS/2025/121 dt 2025-11-26,174800,0,Purchase
+PV-2044,2025-12-03,Mahanadi Polymers,Purchase against invoice MP/2025/167 dt 2025-12-03,210000,0,Purchase
+PV-2045,2025-12-04,Kalinga Steel Traders,Purchase against invoice KST/2025/132 dt 2025-12-04,105700,0,Purchase
+PV-2046,2025-12-20,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/121 dt 2025-12-20,64800,0,Purchase
+PV-2047,2025-12-25,Mahanadi Polymers,Purchase against invoice MP/2025/123 dt 2025-12-25,95700,0,Purchase
+PV-2048,2025-12-26,Barabati Freight Lines,Purchase against invoice BFL/2025/130 dt 2025-12-26,129100,0,Purchase
+PV-2049,2026-01-02,Toshali Engineering Works,Purchase against invoice TEW/2025/116 dt 2026-01-02,139500,0,Purchase
+PV-2050,2026-01-03,Chilika Chemical Supplies,Purchase against invoice CCS/2025/133 dt 2026-01-03,60800,0,Purchase
+PV-2051,2026-01-08,Nilachal Trading Co,Purchase against invoice NTC/2025/015 dt 2026-01-08,268000,0,Purchase
+PV-2052,2026-01-12,Daya Valves & Fittings,Purchase against invoice DVF/2025/098 dt 2026-01-12,262000,0,Purchase
+PV-2053,2026-01-15,Daya Valves & Fittings,Purchase against invoice DVF/2025/134 dt 2026-01-15,93700,0,Purchase
+CN-03,2026-01-17,Daya Valves & Fittings,Credit note CN-03 from Daya Valves & Fittings against invoice DVF/2025/098,0,258000,Credit Note
+PV-2054,2026-01-22,Srikhetra Enterprises,Purchase against invoice SRE/2025/058 dt 2026-01-22,148000,0,Purchase
+PV-2055,2026-01-24,Jagannath Infra Services,Purchase against invoice JIS/2025/125 dt 2026-01-24,88400,0,Purchase
+PV-2056,2026-02-05,Kalinga Steel Traders,Purchase against invoice KST/2025/136 dt 2026-02-05,118200,0,Purchase
+PV-2057,2026-02-06,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/124 dt 2026-02-06,179800,0,Purchase
+PV-2058,2026-02-09,Mahanadi Polymers,Purchase against invoice MP/2025/126 dt 2026-02-09,125100,0,Purchase
+PV-2059,2026-02-14,Utkal Packaging Pvt Ltd,Purchase against invoice UP/2025/289 dt 2026-02-14,96000,0,Purchase
+PV-2060,2026-02-17,Barabati Freight Lines,Purchase against invoice BFL/2025/136 dt 2026-02-17,183000,0,Purchase
+PV-2061,2026-03-07,Toshali Engineering Works,Purchase against invoice TEW/2025/121 dt 2026-03-07,194400,0,Purchase
+PV-2062,2026-03-09,Chilika Chemical Supplies,Purchase against invoice CCS/2025/137 dt 2026-03-09,222200,0,Purchase
+PV-2063,2026-03-11,Daya Valves & Fittings,Purchase against invoice DVF/2025/139 dt 2026-03-11,109300,0,Purchase
+PV-2064,2026-03-12,Jagannath Infra Services,Purchase against invoice JIS/2025/126 dt 2026-03-12,205500,0,Purchase

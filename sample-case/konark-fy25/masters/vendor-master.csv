@@ -1,0 +1,11 @@
+Vendor,GSTIN,PAN,BankAccount,IFSC,Address,ContactEmail,PaymentTerms,OnboardedOn
+Kalinga Steel Traders,21AABCK1234F1Z6,AABCK1234F,91702004411873,UTIB0000456,"Plot 18, Mancheswar Industrial Estate, Bhubaneswar 751010",kalinga.steel@example.com,Net 30,2019-04-15
+Utkal Packaging Pvt Ltd,21AACCU2345G1Z8,AACCU2345G,33045067812234,SBIN0002099,"B-7, Rasulgarh Industrial Area, Bhubaneswar 751025",accounts@utkalpack.example.com,Net 30,2020-08-01
+Mahanadi Polymers,21AADCM3456H1Z1,AADCM3456H,50100299887712,HDFC0001845,"Plot 224, Khurda Industrial Estate, Khurda 752055",billing@mahanadipoly.example.com,Net 15,2018-11-20
+Barabati Freight Lines,21AAEFB4567J1Z3,AAEFB4567J,09876543210981,ICIC0000341,"3, Link Road, Cuttack 753012",ops@barabatifreight.example.com,Net 15,2021-02-10
+Toshali Engineering Works,21AAFCT5678K1Z5,AAFCT5678K,64012345998877,BARB0BHUBAN,"D-2, Chandaka Industrial Estate, Bhubaneswar 751024",toshali.works@example.com,Net 30,2017-06-05
+Chilika Chemical Supplies,21AAGCC6789L1Z7,AAGCC6789L,91802233445566,UTIB0000789,"Plot 5, Jatni Industrial Area, Khurda 752050",chilika.chem@example.com,Net 15,2022-03-18
+Daya Valves & Fittings,21AAHCD7890M1Z9,AAHCD7890M,35678812349900,SBIN0004410,"19, Puri Bypass Road, Bhubaneswar 751002",daya.valves@example.com,Net 15,2023-07-22
+Jagannath Infra Services,21AAJCJ8901N1Z2,AAJCJ8901N,50100377665544,HDFC0002210,"Unit 4, Patia Station Road, Bhubaneswar 751024",jis.accounts@example.com,Net 15,2024-01-09
+Srikhetra Enterprises,21AAKCS9012P1Z4,AAKCS9012P,91702004155826,UTIB0000123,"Plot 45, Saheed Nagar, Bhubaneswar 751007",srikhetra.ent@example.com,Net 15,2025-06-02
+Nilachal Trading Co,21AALCN0123Q1Z6,AALCN0123Q,33012077645521,SBIN0001102,"Qr 12/B, Unit-9 Flats, Bhubaneswar 751022",nilachal.trading@example.com,Net 15,2025-10-20

@@ -1,0 +1,14 @@
+Journal No,Date,Narration,DebitAccount,CreditAccount,Amount
+JV-5001,2025-04-30,Depreciation on fixed assets for April 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5002,2025-05-31,Depreciation on fixed assets for May 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5003,2025-06-30,Depreciation on fixed assets for June 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5004,2025-07-31,Depreciation on fixed assets for July 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5005,2025-08-31,Depreciation on fixed assets for August 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5006,2025-09-30,Depreciation on fixed assets for September 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5007,2025-10-31,Depreciation on fixed assets for October 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5008,2025-11-30,Depreciation on fixed assets for November 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5009,2025-12-31,Depreciation on fixed assets for December 2025,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5010,2026-01-31,Depreciation on fixed assets for January 2026,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5011,2026-02-28,Depreciation on fixed assets for February 2026,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5013,2026-03-31,Depreciation on fixed assets for March 2026,Depreciation A/c,Accumulated Depreciation A/c,62500
+JV-5012,2026-03-31,Provision for statutory audit fees FY25,Audit Fees A/c,Provision for Expenses A/c,150000

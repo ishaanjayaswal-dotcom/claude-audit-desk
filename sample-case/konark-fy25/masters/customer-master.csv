@@ -1,0 +1,9 @@
+Customer,GSTIN,Address,ContactEmail,CreditLimit,CreditDays
+Paradeep Fisheries Exports LLP,21AAAFP4411A1ZC,"Port Township, Paradeep 754142",finance@paradeepfish.example.com,1500000,30
+Rourkela Metal Works Pvt Ltd,21AABCR5522B1ZE,"Sector 19, Rourkela 769005",tax@rourkelametal.example.com,2000000,45
+Sambalpur Textiles Co,21AACFS6633C1ZG,"Golebazar, Sambalpur 768001",accounts@sambaltex.example.com,1000000,30
+Berhampur Agro Traders,21AADFB7744D1ZJ,"Gandhi Nagar, Berhampur 760001",berhampur.agro@example.com,800000,30
+Cuttack Auto Components Pvt Ltd,21AAECC8855E1ZL,"Jagatpur Industrial Estate, Cuttack 754021",payables@cuttackauto.example.com,1800000,45
+Puri Hospitality Supplies,21AAFFP9966F1ZN,"VIP Road, Puri 752001",puri.hospitality@example.com,600000,30
+Balasore Cables Ltd,21AAGCB0077G1ZQ,"Balgopalpur Industrial Estate, Balasore 756020",gst@balasorecables.example.com,2500000,45
+Angul Mining Services LLP,21AAHFA1188H1ZS,"NALCO Nagar Road, Angul 759145",angul.mining@example.com,1200000,30
