@@ -36,7 +36,7 @@ Notes on the files:
 - **Formats:** `.xlsx`, `.csv`, or exports straight from Tally / your accounting system all work. The desk reads raw rows — it does not need a particular template.
 - **Naming:** the names above are a convention, not a requirement. Keep them recognisable; the desk will identify each file by its contents and say what it found.
 - **Completeness beats polish.** If a file is missing (say, no GSTR-2B for two months), still run the engagement — the desk will state the gap in the run-log and scope the GST lane accordingly, rather than guessing.
-- **What each lane needs:** the Accountant uses the day-book, ledgers, and TB; the GST Specialist uses `registers/`; the Forensic Analyst uses the day-book and `bank/`; the Vendor-&-Payroll Cross-checker uses `masters/` and `bank/`. If a whole folder is missing, that lane will report itself as out of scope.
+- **What each lane needs:** the Accountant uses the day-book, ledgers, and TB; the Indirect Tax Manager uses `registers/`; the Forensic Analyst uses the day-book and `bank/`; the Vendor-&-Payroll Cross-checker uses `masters/` and `bank/`. The knowledge lanes (direct tax, international tax, corporate law, IBC) additionally use their `knowledge/<domain>/` folders — populate the ones you practise in (see each folder's README). If a whole folder is missing, that lane will report itself as out of scope.
 
 ## 2 · Put the client on the roster
 
@@ -56,7 +56,7 @@ In the workspace, say:
 
 > **"Run an engagement on `clients/<client-name>/FY25/`."**
 
-The desk will read its memory first (this client's approval limit, materiality, known vendors, prior findings), post a short plan, fan the five specialists out in parallel, tie the books, validate every finding maker–checker style, and write the working papers into that client's folder:
+The desk will read its memory first (this client's approval limit, materiality, known vendors, prior findings), post a short plan naming the lanes it's activating, fan those specialists out in parallel, tie the books, validate every finding maker–checker style (legal citations included), and write the working papers into that client's folder:
 
 - `run-log.md` — the live audit trail
 - `findings-sheet.xlsx` — one row per validated finding

@@ -34,8 +34,9 @@ Rules that keep it valid and consistent:
 - `name` is kebab-case and matches the file name exactly.
 - `description` is a **trigger** ("Use for the … lane of an audit engagement.").
 - `tools` and `model` are optional — omit either line to inherit. Don't invent tool names.
-- The body always covers: **Lane (segregation of duties)**, **Inputs you expect** (incl. what it reads from `memory/`), **Method**, **Validation rule** (the two-source rule for this lane; nothing is a finding until the Rules Validator passes it), and **What you return**.
-- Keep the desk's discipline: computes from raw rows, quantifies in ₹, cites exact ids, respects the single-client scope and the two gates.
+- The body always covers: **Lane (segregation of duties)**, **Inputs you expect** (incl. what it reads from `memory/`), **Method**, **Validation rule** (the two-source rule for this lane; nothing is a finding until the Auditor passes it), and **What you return**.
+- Keep the desk's discipline: computes from raw rows, quantifies in ₹, cites exact ids, respects the single-client scope and the gates.
+- If the new role states rules of law, add a **Grounding** section: it works only from a `knowledge/<domain>/` folder and the approved lookups in `docs/DATA-SOURCES.md`, cites every rule (file + section, or lookup + date), logs every lookup, and says "not covered — flagging for human research" rather than answering from training memory. Create the knowledge folder with a README of real sources alongside the agent.
 
 ## Step 3 — Add a matching skill (optional but recommended)
 If the role also deserves a reusable *method* document, create `.claude/skills/<name>/SKILL.md` with frontmatter `name` + `description` and a method body mirroring the agent. An agent and its skill should tell the same story — the skill is the how-to, the agent is the spawnable specialist.

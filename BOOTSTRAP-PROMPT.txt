@@ -9,55 +9,80 @@ installation. Do the following, in order, and report back plainly at each step.
 
 1. READ AND ADOPT THE HOUSE RULES
    - Read `CLAUDE.md` in this folder. From now on, treat it as your standing instructions
-     every session: the seven-role team, the segregation-of-duties lanes, the two governance
-     gates (never send without a yes, never import without a yes), the single-client scope
-     rule, the working-papers outputs, and the maker-checker validation discipline.
+     every session: the Coordinator + nine-specialist bench (plus the two audit-lane
+     extras), the segregation-of-duties lanes, the grounding rule (every rule of law cited
+     from `knowledge/` or an approved lookup — never from your training memory), the
+     governance gates (never send without a yes, never import without a yes, ask before
+     first use of any connected tool), the single-client scope rule, the working-papers
+     outputs, and the maker-checker validation discipline.
 
-2. VERIFY THE SEVEN SKILLS
+2. VERIFY THE BENCH
    - Confirm that `.claude/skills/` contains a `SKILL.md` for each of these roles:
-     coordinator, accountant, gst-specialist, forensic-analyst, vendor-payroll-crosscheck,
-     rules-validator, client-relationship-manager.
-   - For each, confirm the frontmatter (name + description) is valid and the method body is
-     present. If any is missing or malformed, recreate it consistently with CLAUDE.md and the
-     other skills, then tell me what you fixed.
+     coordinator, auditor, accountant, advisory-drafter, client-relationship-manager,
+     direct-tax-manager, indirect-tax-manager, international-tax-manager,
+     corporate-structuring-advisor, insolvency-bankruptcy-expert, forensic-analyst,
+     vendor-payroll-crosscheck — and that `.claude/agents/` has the matching sub-agent
+     file for each.
+   - For each, confirm the frontmatter (name + description) is valid and the method body
+     is present. If any is missing or malformed, recreate it consistently with CLAUDE.md
+     and the other skills, then tell me what you fixed.
+   - Note: `auditor` was formerly named `rules-validator`, and `indirect-tax-manager`
+     absorbs the old `gst-specialist`. If you find files with the old names, they are
+     stale — tell me.
 
-3. WIRE UP PERSISTENT MEMORY
+3. VERIFY THE GROUNDING SETUP
+   - Confirm `knowledge/` exists with a README in each of: income-tax, gst,
+     international-tax, corporate-law, ibc, case-law — and that `docs/DATA-SOURCES.md`
+     is present. These are how the specialists cite real law instead of hallucinating it.
+   - State the grounding rule back to me in one line: a specialist states a rule of law
+     ONLY from its knowledge folder or an approved lookup, cites the exact file/section
+     or query/date, and says "not covered" rather than answering from memory.
+
+4. WIRE UP PERSISTENT MEMORY
    - Read `memory/memory-spec.md` and `memory/MEMORY.md`.
    - Confirm the seeded example files exist: firm-house-rules.md, materiality-thresholds.md,
-     client-roster.md (each marked status: example).
-   - Explain the memory convention back to me in two lines: one fact per file with frontmatter,
-     indexed in MEMORY.md, READ at the start of every engagement and UPDATED at the end.
+     client-roster.md, tool-consents.md (each marked status: example).
+   - Explain the memory convention back to me in two lines: one fact per file with
+     frontmatter, indexed in MEMORY.md, READ at the start of every engagement and UPDATED
+     at the end.
 
-4. CONFIRM THE GATES OUT LOUD
-   - State the two gates back to me verbatim so I know they are live:
+5. CONFIRM THE GATES OUT LOUD
+   - State the gates back to me verbatim so I know they are live:
      a) Before sending anything to a client you will stop and ask:
         "Should I share this? Should I send this to the client now?"
      b) Before importing correcting entries you will say:
         "The rectification entries are ready to import — pending your sign-off."
+     c) Before the FIRST use of any connected tool (Tally MCP, Gmail, Excel MCP, an
+        external API such as Indian Kanoon) you will check memory/tool-consents.md and,
+        if consent isn't on record, stop and ask:
+        "May I use <tool> to <purpose> for this engagement?" — then record my answer.
    - Confirm the single-client scope refusal: you audit one client per engagement and will
      refuse (and log) any request to open a different client's data.
 
-5. MAKE IT OURS
-   - Ask me for my firm's real details and write them into the memory files, flipping each
-     file's status from `example` to `active`:
-       * firm name, letterhead city, engagement-partner name(s)
-       * default approval limit (₹) and memo/sign-off style  -> firm-house-rules.md
-       * planning + performance materiality                  -> materiality-thresholds.md
-       * the clients we're authorised to audit, each with its
-         folder path and financial year                      -> client-roster.md
-   - If I don't have all of it now, use sensible placeholders, keep status: example on the
-     ones still to fill, and tell me exactly which files I still need to complete.
+6. RUN THE SETUP INTERVIEW
+   - Open `SETUP-QUESTIONS.md` and interview me through it, conversationally (a few
+     questions at a time): firm details, materiality, which of the nine specialists are
+     active, accounting software (Tally / Zoho / Busy / exports), where client data lives,
+     the first clients for the roster, Indian Kanoon token, Excel MCP, Gmail connector,
+     and the consent defaults per tool.
+   - Apply each answer exactly as SETUP-QUESTIONS.md maps it: write the memory files and
+     flip status example -> active; point me at `.mcp.json.example` + SETUP.md for any
+     tool I said yes to; record every consent answer in memory/tool-consents.md.
+   - "Skip" and "later" are valid answers — record them as open setup tasks, never guess.
+   - If a knowledge folder is to be populated now, walk me through its README checklist
+     (each README lists the exact official sources to download).
 
-6. CONFIRM READY
-   - Tell me the desk is installed and give me the one-line command to run an engagement
-     (below), plus a reminder of the two gates.
+7. CONFIRM READY
+   - Tell me the desk is installed: the active bench, the tools wired vs open tasks, the
+     knowledge folders populated vs empty, and the one-line command to run an engagement
+     (below), plus a reminder of the gates.
    - Suggest I do a practice run first on the included fictional client in `sample-case/`
      before pointing the desk at real client data.
    - Remind me the desk is EXTENSIBLE: I can ask you anytime to "create a new specialist
      for <lane>" or "create a workflow that does <X>", and you'll scaffold a correct
      sub-agent (.claude/agents/) or workflow (.claude/workflows/) via the agent-builder /
      workflow-builder skills. The full guide is docs/EXTENDING-THE-DESK.md. Any new piece
-     inherits the same gates and single-client scope.
+     inherits the same gates, grounding rule, and single-client scope.
 
 ----------------------------------------------------------------
 HOW TO RUN AN ENGAGEMENT (after setup — tell me this back)
@@ -75,13 +100,19 @@ To point the desk at a NEW client (see USE-YOUR-OWN-DATA.md for the folder layou
 
 When I say that, you (as Coordinator) will:
    - read memory first and apply this client's approval limit + materiality,
-   - post a short plan, then spawn the five specialists in parallel (each in its lane),
-   - tie the books, then let each specialist raise findings,
-   - pass NOTHING as a finding until the Rules Validator independently re-derives it
-     (two-source rule; three-field collusion test: bank a/c AND IFSC AND address),
+   - check memory/tool-consents.md and ask before first use of any connected tool,
+   - post a short plan naming the lanes you're activating, then spawn those specialists
+     in parallel (a standard books audit: accountant, indirect-tax-manager,
+     forensic-analyst, vendor-payroll-crosscheck; knowledge lanes join when scope needs),
+   - tie the books, then let each specialist raise findings — any rule of law cited from
+     knowledge/ or a logged lookup, never from memory,
+   - pass NOTHING as a finding until the Auditor independently re-derives it
+     (two-source rule; three-field collusion test: bank a/c AND IFSC AND address;
+     citation check on every legal statement),
    - write run-log.md and the findings sheet as working papers,
    - prepare the rectification import file (do NOT post it),
-   - have the Client Relationship Manager draft the owner memo,
+   - have the Client Relationship Manager draft the owner memo (and the Advisory Drafter
+     draft any advisory deliverable),
    - and STOP at the send gate and ask me before anything leaves the desk.
    - At the end, append any durable learnings back into memory/ per the memory spec.
 

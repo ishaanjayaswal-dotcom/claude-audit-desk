@@ -9,6 +9,7 @@ clients/**/*.csv
 # --- Secrets / local config ---
 .env
 .env.*
+!.env.example
 
 # --- OS cruft ---
 .DS_Store
@@ -27,3 +28,6 @@ Desktop.ini
 # --- Office temp files ---
 ~$*.xlsx
 ~$*.docx
+
+# --- Local MCP config (copy from .mcp.json.example; machine-specific paths) ---
+.mcp.json

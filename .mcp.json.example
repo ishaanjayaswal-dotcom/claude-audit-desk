@@ -1,0 +1,45 @@
+{
+  "_instructions": [
+    "Copy this file to .mcp.json, keep ONLY the servers you actually use, and delete every key starting with an underscore.",
+    "Full setup walkthrough per server: SETUP.md (section 'Connect your tools'). What each source really is: docs/DATA-SOURCES.md.",
+    "Governance reminder: wiring a tool here does NOT authorise the desk to use it. The desk still asks before first use (memory/tool-consents.md), and sends/imports always stop at their gates."
+  ],
+
+  "mcpServers": {
+
+    "tally": {
+      "_what": "TallyPrime, via the community tally-mcp-server (github.com/dhananjay1405/tally-mcp-server) — trial balance, P&L, ledgers, stock, statements. Talks to TallyPrime's XML/HTTP gateway.",
+      "_setup": "1) In TallyPrime: F1 > Settings > Connectivity > Client/Server configuration > 'TallyPrime acts as' = Both/Server (gateway on localhost:9000; licensed Tally only). 2) Download the release zip from the GitHub repo (it is NOT on npm) and unzip it. 3) Point the path below at its dist/index.mjs. Claude Desktop users can use the repo's one-click .mcpb extension instead of this entry.",
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/tally-mcp-server/dist/index.mjs"]
+    },
+
+    "excel": {
+      "_what": "Excel working papers, via excel-mcp-server (PyPI: excel-mcp-server, github.com/haris-musa/excel-mcp-server). Create/read/write .xlsx, formulas, charts, pivots — no Excel installation needed.",
+      "_setup": "Requires Python 3.10+ and uv (docs.astral.sh/uv). Nothing else — uvx fetches the package on first run.",
+      "command": "uvx",
+      "args": ["excel-mcp-server", "stdio"]
+    },
+
+    "filesystem": {
+      "_what": "Official filesystem MCP (@modelcontextprotocol/server-filesystem) — mainly for Claude Desktop, to scope file access to this workspace. Claude Code reads files natively and does not need it.",
+      "_setup": "Requires Node.js. Set the path to THIS folder (the workspace root).",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/ABSOLUTE/PATH/TO/claude-audit-desk"]
+    },
+
+    "gmail-community": {
+      "_what": "OPTIONAL and NOT the recommended route. Community Gmail MCP (npm: @gongrzhe/server-gmail-autoauth-mcp) — it CAN send email, which is exactly what the desk's send gate exists to control, and it was last maintained mid-2025.",
+      "_recommended_instead": "Use the FIRST-PARTY Gmail connector in claude.ai / Claude Desktop (Settings > Connectors > Gmail): read/search/draft only — it cannot send, which matches the send gate. The connector is configured in the app, not in this file.",
+      "_setup": "Only if you accept the risk: create a Google Cloud OAuth client, save credentials per the repo README, then run once with 'auth' to authorise.",
+      "command": "npx",
+      "args": ["-y", "@gongrzhe/server-gmail-autoauth-mcp"]
+    }
+  },
+
+  "_not_mcps": {
+    "indian-kanoon": "No production MCP server exists (July 2026). Use the shipped fetch script instead: scripts/indiankanoon-lookup.sh, with INDIANKANOON_API_TOKEN in .env. See knowledge/case-law/README.md.",
+    "gst-gstn": "GSTN's APIs are GSP-only (commercial). No usable public GST MCP for live portal data; offline GSTIN checksum/HSN validation exists (github.com/rehan1020/MCP-India-Stack) if you want it.",
+    "mca": "No public MCA API and no MCA MCP. Use browser lookups saved as extracts, the free data.gov.in dataset API, or a commercial vendor. See docs/DATA-SOURCES.md."
+  }
+}

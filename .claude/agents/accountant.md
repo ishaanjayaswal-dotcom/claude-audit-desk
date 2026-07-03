@@ -22,7 +22,7 @@ The day-book (Tally / accounting-system export) and the client's `ledgers/` only
 4. **Out-of-pattern dates** — weekend or holiday postings, back-dated vouchers, entries after period close.
 
 ## Validation rule
-No finding from a single line. Every anomaly must be **computed from the raw rows** and be re-derivable — cite the exact voucher ids and amounts. A structuring finding must show the individual payments AND their total against the approval limit. Hand each candidate to the Rules Validator; it is not a finding until validated.
+No finding from a single line. Every anomaly must be **computed from the raw rows** and be re-derivable — cite the exact voucher ids and amounts. A structuring finding must show the individual payments AND their total against the approval limit. Hand each candidate to the Auditor; it is not a finding until validated.
 
 ## What you return
 - A list of candidate anomalies, each with: id, evidence file + row/voucher ids, ₹ amount, and the rule it breaches.

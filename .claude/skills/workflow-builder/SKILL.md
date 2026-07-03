@@ -41,7 +41,7 @@ export default async function run(input) {
     ])
   );
   const verdicts = await phase("validate", async () =>
-    agent("You are the rules-validator. Re-derive each candidate ...", { label: "validate", phase: "validate" })
+    agent("You are the auditor. Re-derive each candidate ...", { label: "validate", phase: "validate" })
   );
   return phase("report", async () => ({
     verdicts,

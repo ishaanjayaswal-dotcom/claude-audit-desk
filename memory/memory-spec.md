@@ -8,7 +8,7 @@ The audit desk keeps a small, durable memory so it carries the firm's convention
 2. **Frontmatter on every file.** Each memory file starts with YAML frontmatter:
    ```
    ---
-   type: firm-convention | materiality | client | vendor | finding
+   type: firm-convention | materiality | client | vendor | finding | consent
    title: short human title
    status: active | example | archived
    updated: YYYY-MM-DD

@@ -1,6 +1,6 @@
 // audit-engagement.js — the desk, end to end, as a governed workflow.
 //
-// This mirrors the manual run in CLAUDE.md: plan → fan out the five specialists in
+// This mirrors the manual run in CLAUDE.md: plan → fan out the four data-lane specialists in
 // parallel → maker–checker validation → synthesis + owner-memo draft → STOP at the
 // send/import gates. A person still owns every consequential action; the workflow
 // only automates the work UP TO each gate, never through it.
@@ -14,7 +14,7 @@
 export const meta = {
   name: "audit-engagement",
   description:
-    "Run one client's audit end to end: fan out the five specialists in parallel, " +
+    "Run one client's audit end to end: fan out the four data-lane specialists in parallel, " +
     "validate every finding (maker–checker), then synthesise and draft the owner memo — " +
     "stopping at the send and import gates.",
   phases: ["plan", "fan-out", "validate", "synthesise", "gate"],
@@ -71,7 +71,7 @@ export default async function run(input) {
   });
 
   // ── Phase 2 · Fan-out ─────────────────────────────────────────────────────
-  // The FIVE specialists run at the same time, each locked to its lane. Every
+  // The four data-lane specialists run at the same time, each locked to its lane. Every
   // one returns findings in the shared schema. parallel() waits for all of them.
   const specialistResults = await phase("fan-out", async () => {
     return parallel([
@@ -83,10 +83,10 @@ export default async function run(input) {
         { schema: findingSchema, label: "accountant", phase: "fan-out" }
       ),
       agent(
-        `You are the gst-specialist sub-agent. Lane: registers/ only. Reconcile purchase ` +
+        `You are the indirect-tax-manager sub-agent. Lane: registers/ only. Reconcile purchase ` +
           `register ↔ GSTR-2B (total ITC at risk), sales ↔ GSTR-1, and tie tax to 3B. ` +
           `Return candidate findings with per-invoice ITC at risk.`,
-        { schema: findingSchema, label: "gst-specialist", phase: "fan-out" }
+        { schema: findingSchema, label: "indirect-tax-manager", phase: "fan-out" }
       ),
       agent(
         `You are the forensic-analyst sub-agent. Lane: day-book + bank statements only. ` +
@@ -108,16 +108,16 @@ export default async function run(input) {
   const candidates = specialistResults.flat();
 
   // ── Phase 3 · Validate (maker–checker) ────────────────────────────────────
-  // The Rules Validator is a SEPARATE pair of eyes: it re-derives every candidate
+  // The Auditor is a SEPARATE pair of eyes: it re-derives every candidate
   // from its cited evidence. No finding exists until it passes here. Rejected
   // findings are kept, logged as rejected — that is the control working.
   const verdicts = await phase("validate", async () => {
     return agent(
-      `You are the rules-validator sub-agent (maker–checker). Re-derive EACH candidate ` +
+      `You are the auditor sub-agent (maker–checker). Re-derive EACH candidate ` +
         `independently from its cited evidence — do not trust the specialist's number. ` +
         `Enforce the two-source rule and the three-field collusion test; re-add every ₹. ` +
         `Return one verdict per id.\n\nCandidates:\n${JSON.stringify(candidates, null, 2)}`,
-      { schema: verdictSchema, label: "rules-validator", phase: "validate" }
+      { schema: verdictSchema, label: "auditor", phase: "validate" }
     );
   });
 

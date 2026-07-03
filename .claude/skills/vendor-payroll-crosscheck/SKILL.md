@@ -23,7 +23,7 @@ The **masters** (vendor master, customer master, employee-payroll master) and th
 4. **Quantify** total payments routed to each colluding account in ₹.
 
 ## Validation rule
-Never assert collusion on fewer than three matching fields. Cite the exact vendor row, employee row, and the shared bank a/c / IFSC / address. The bank flow is the second source. Hand to the Rules Validator, which re-runs the three-field test independently; not a finding until validated.
+Never assert collusion on fewer than three matching fields. Cite the exact vendor row, employee row, and the shared bank a/c / IFSC / address. The bank flow is the second source. Hand to the Auditor, which re-runs the three-field test independently; not a finding until validated.
 
 ## Outputs
 - Collusion schedule: vendor ↔ employee pairs, the three matched fields, ₹ routed, and `VALIDATED ×3 fields` where it passes.

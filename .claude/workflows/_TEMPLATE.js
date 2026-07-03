@@ -66,7 +66,7 @@ export default async function run(input) {
   // ── Phase 3 · validate (maker–checker — keep this gate) ───────────────────
   const verdicts = await phase("validate", async () => {
     return agent(
-      `You are the rules-validator. Re-derive each candidate independently from its ` +
+      `You are the auditor. Re-derive each candidate independently from its ` +
         `cited evidence; enforce the two-source rule. Return a verdict per id.\n\n` +
         `${JSON.stringify(results.flat(), null, 2)}`,
       { label: "validate", phase: "validate" }

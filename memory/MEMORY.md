@@ -13,6 +13,9 @@ Seeded example files are marked `example` in their frontmatter — replace their
 ## Clients
 - [Client roster](client-roster.md) — the clients this desk is authorised to audit, with folder path, financial year, and engagement partner.
 
+## Tool consents
+- [Tool consents](tool-consents.md) — which connected tools (Tally MCP, Gmail, Excel MCP, Indian Kanoon API, …) the human has approved, for what use and scope. The desk asks before the first use of any tool not on this list.
+
 ## Recurring vendors
 _(none yet — add one file per recurring/known vendor as they are cleared or flagged, e.g. `vendor-<name>.md`)_
 

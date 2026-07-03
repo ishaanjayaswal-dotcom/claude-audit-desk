@@ -1,6 +1,6 @@
 # Workflows — the desk as a repeatable pipeline
 
-A **workflow** is a script the Workflow tool runs. It orchestrates the desk's sub-agents across named **phases** so a whole engagement runs the same way every time — plan, fan out the five specialists in parallel, validate (maker–checker), synthesise, and stop at the gates. Where a *skill* teaches one role its method and an *agent* is one specialist you spawn, a *workflow* wires the roles together into one governed run.
+A **workflow** is a script the Workflow tool runs. It orchestrates the desk's sub-agents across named **phases** so a whole engagement runs the same way every time — plan, fan out the data-lane specialists in parallel, validate (maker–checker), synthesise, and stop at the gates. Where a *skill* teaches one role its method and an *agent* is one specialist you spawn, a *workflow* wires the roles together into one governed run.
 
 ## Heads-up: workflows need a Workflow-capable harness
 
@@ -8,7 +8,7 @@ Workflows run on a harness that provides the orchestration runtime — **Claude 
 
 ## What's here
 
-- **`audit-engagement.js`** — a complete, working example: the desk end to end. Fans out the five specialists in parallel with a shared findings schema, runs the Rules Validator to re-derive every finding, then synthesises and drafts the owner memo — halting at the send and import gates. Read it as the reference for how the pieces fit.
+- **`audit-engagement.js`** — a complete, working example: the desk end to end. Fans out the four data-lane specialists in parallel with a shared findings schema, runs the Auditor to re-derive every finding, then synthesises and drafts the owner memo — halting at the send and import gates. Read it as the reference for how the pieces fit.
 - **`_TEMPLATE.js`** — a commented skeleton to copy for your own pipeline.
 
 ## The shape of a workflow

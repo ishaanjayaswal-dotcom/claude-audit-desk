@@ -7,7 +7,7 @@
 # comment lines when you're done — leave only real values.
 # ─────────────────────────────────────────────────────────────────────────────
 
-# REQUIRED. kebab-case, unique, matches the file name (file: gst-specialist.md → name: gst-specialist).
+# REQUIRED. kebab-case, unique, matches the file name (file: indirect-tax-manager.md → name: indirect-tax-manager).
 name: your-agent-name
 
 # REQUIRED. WHEN this agent should be used — this is what the desk's router matches on,
@@ -48,7 +48,7 @@ who makes a finding is never the one who checks it — keep this lane clean.
 ## Validation rule
 State the two-source rule for THIS lane: which two independent files a finding must appear
 in. Never raise a finding from a single file. Cite exact rows/ids/amounts so the Rules
-Validator can re-derive it. It is not a finding until the Rules Validator passes it.
+Validator can re-derive it. It is not a finding until the Auditor passes it.
 
 ## What you return
 - The candidate findings: id, evidence file + row ids, ₹ amount, rule breached.

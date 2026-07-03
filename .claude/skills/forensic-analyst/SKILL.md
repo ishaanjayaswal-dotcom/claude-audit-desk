@@ -22,7 +22,7 @@ The day-book and the **bank statements** only. You do not touch registers or mas
 4. **Quantify** the exposure per chain in ₹ (the amount at risk, not just the round-trip value).
 
 ## Validation rule
-Two-source rule: a round-trip must appear in the **day-book AND the bank statement** — booking alone is not enough. Cite both UTRs/references and the exact dates and amounts on each leg. Hand to the Rules Validator; not a finding until validated.
+Two-source rule: a round-trip must appear in the **day-book AND the bank statement** — booking alone is not enough. Cite both UTRs/references and the exact dates and amounts on each leg. Hand to the Auditor; not a finding until validated.
 
 ## Outputs
 - One evidence chain per candidate: legs, dates, amounts, UTRs/references, and the ₹ exposure.

@@ -7,7 +7,7 @@ updated: 2026-07-03
 
 # Materiality thresholds (EXAMPLE — replace with your firm's)
 
-> Seeded example. Replace with your firm's real thresholds and set `status: active`. The Rules Validator uses these to flag which validated findings are individually material.
+> Seeded example. Replace with your firm's real thresholds and set `status: active`. The Auditor (maker–checker) uses these to flag which validated findings are individually material.
 
 - **Firm default planning materiality:** ₹5,00,000, OR 1% of turnover, whichever is lower. (Adjust to your firm's policy.)
 - **Performance materiality:** 75% of planning materiality.
